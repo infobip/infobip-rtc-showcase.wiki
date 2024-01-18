@@ -75,8 +75,9 @@ populate it with the following data:
 }
 ```
 
-When running the application, use an additional argument `--phone-number={phone-number}` to enable a phone call
-scenario. Replace `{phone-number}` with the desired phone number to receive the call.
+To enable a phone call scenario while running the application, provide the additional argument
+`--phone-number={phone-number}` in the command line. Replace `{phone-number}` with the specific phone number to which
+you want the call to be made.
 
 In the project directory `./calls-api-showcase/node`:
 
@@ -89,11 +90,8 @@ npm install
 - start the application by running:
 
 ```shell
-npm start --phone-number={phone-number}
+npm run start -- --phone-number={phone-number}
 ```
-
-After successfully running the app, access it by opening a localhost URL in your web browser:
-[http://localhost:8090](http://localhost:8090).
 </details>
 
 <details>

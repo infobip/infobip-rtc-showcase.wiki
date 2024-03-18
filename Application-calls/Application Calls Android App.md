@@ -131,13 +131,13 @@ in your terminal to obtain a public URL:
 ngrok http 8090
 ```
 
-### 4. (Prerequisite) Creating and configuring the Calls Application
+### 4. (Prerequisite) Creating and configuring the Calls API configuration
 
 Actions made on calls, conferences and dialogs using the Calls API trigger one or several events. These events are
 sent to your exposed webhook. A definition of a webhook exposed by your application to receive these events is
 included in a corresponding subscription.
 
-For more information on creating a new application and setting up subscriptions, please refer to the
+For more information on creating a new API configuration and setting up subscriptions, please refer to the
 [Calls documentation](https://www.infobip.com/docs/voice-and-video/calls#applications-concepts). Note that the minimal
 set of required events to subscribe to, ensuring the Calls API Showcase App functions as expected, includes the
 following events: `CALL_RECEIVED`, `CALL_ESTABLISHED`, `CALL_FINISHED`, `CALL_FAILED`, and `SAY_FINISHED`.
@@ -166,6 +166,13 @@ Finally, add your `google-services.json` to the `./android/audio-and-video-calls
 receiving of notifications about incoming calls.
 
 ### 6. Running the Showcase Apps
+
+Before running the Application Calls Showcase App, make sure to edit the `Config.kt` file. Please note that the
+`YOUR_CALLS_CONFIGURATION_ID` should be the one previously obtained by following [this](#prerequisite-creating-and-configuring-the-calls-api-configuration) step:
+
+```kotlin
+const val CALLS_CONFIGURATION_ID = "YOUR_CALLS_CONFIGURATION_ID"
+```
 
 You can run the Showcase App on an Android emulator. 
 

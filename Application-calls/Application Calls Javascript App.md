@@ -130,13 +130,13 @@ in your terminal to obtain a public URL:
 ngrok http 8090
 ```
 
-### 4. (Prerequisite) Creating and configuring the Calls application
+### 4. (Prerequisite) Creating and configuring the Calls API configuration
 
 Actions made on calls, conferences and dialogs using the Calls API trigger one or several events. These events are 
 sent to your exposed webhook. A definition of a webhook exposed by your application to receive these events is 
 included in a corresponding subscription.
 
-For more information on creating a new application and setting up subscriptions, please refer to the
+For more information on creating a new API configuration and setting up subscriptions, please refer to the
 [Calls documentation](https://www.infobip.com/docs/voice-and-video/calls#applications-concepts). Note that the minimal 
 set of required events to subscribe to, ensuring the Calls API Showcase App functions as expected, includes the 
 following events: `CALL_RECEIVED`, `CALL_ESTABLISHED`, `CALL_FINISHED`, `CALL_FAILED`, and `SAY_FINISHED`.
@@ -154,11 +154,12 @@ Before running the Showcase App, create a `config.json` file in the following di
 - React: `./js/application-calls/react/src`
 - jQuery: `./js/application-calls/jquery/public/config`
 
-and populate it with the [previously](#4-prerequisite-creating-and-configuring-the-calls-application) obtained `applicationId`:
+and populate it with the [previously](#4-prerequisite-creating-and-configuring-the-calls-api-configuration) obtained 
+`callsConfigurationId`:
 
 ```
 {
-  "INFOBIP_APP_ID": "YOUR_APP_ID"
+  "INFOBIP_CALLS_CONFIGURATION_ID": "YOUR_CALLS_CONFIGURATION_ID"
 }
 ```
 
